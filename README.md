@@ -1,9 +1,11 @@
 # Med Square - The Operating System for Medical AI Research
 
-![Built with Google Antigravity](https://img.shields.io/badge/Built%20with-Google%20Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+[![Built with Google Antigravity](https://img.shields.io/badge/Built%20with-Google%20Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://deepmind.google/)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+
+### 🔗 **Live Demo: [med-square-86b60.web.app](https://med-square-86b60.web.app/)**
 
 **Med Square** is a unified workspace for multimodal medical AI analysis. It enables researchers to benchmark advanced models like **Gemini 2.0 Flash**, **Med-Flamingo**, and **LLaVA-Med** side-by-side, access real-time investigation feeds, and manage clinical note summarization in a secure, privacy-first environment.
 
@@ -82,7 +84,11 @@ Med Square is evolving rapidly. Here is what's next:
 *   🤖 **Agentic Research workflows**: Autonomous agents that can scrape PubMed, summarize 50+ papers, and generate a meta-analysis report overnight.
 *   📱 **Mobile Companion App**: A React Native companion for monitoring long-running inference jobs and receiving research alerts on iOS/Android.
 *   ⚡ **Browser-Based Inference**: Integration of WebGPU to run localized models (like Llama-3-8b) directly in the browser for zero-latency analysis.
+
+### Premium Enterprise Plan (Coming Soon)
+*   🔐 **SSO & Team Management**: Centralized billing and role-based access control for research labs.
 *   🏥 **FHIR Integration**: Direct connectivity with Electronic Health Records (EHR) for secure clinical data context.
+*   ☁️ **Dedicated GPU Clusters**: Access to fine-tuned proprietary models hosted on private infrastructure.
 
 ---
 © 2026 Med Square AI. Research Use Only.
