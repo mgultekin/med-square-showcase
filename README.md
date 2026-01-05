@@ -57,9 +57,32 @@ We have included key files in this repository to demonstrate the engineering sta
 
 ---
 
-## 👨‍💻 Development Journey
+## 🚦 How to Use
 
-This project was architected and developed with the assistance of **Google Antigravity**, an advanced AI coding agent. It represents a new era of "AI-Augmented Engineering," where human vision directs high-velocity AI implementation.
+### Quick Start (Guest Mode)
+Explore the UI and features instantly without API keys.
+1.  Navigate to the [Live Demo](https://med-square-86b60.web.app/).
+2.  Click **"Try Guest Mode"** or **"Guest Mode"** in the top right.
+3.  Browse the Dashboard, Model Catalog, and pre-loaded Project workspaces.
+
+### Full Power (BYO-Key)
+To perform actual live inference and analysis:
+1.  Click **"Sign In"** to authenticate via Google.
+2.  Navigate to **Settings**.
+3.  Enter your **Google Gemini API Key** (or OpenAI/HuggingFace keys).
+4.  Your key is encrypted and stored locally in your browser.
+5.  Start a new Chat or Project to run queries against medical texts and images.
+
+---
+
+## 🔮 Roadmap & Future Development
+
+Med Square is evolving rapidly. Here is what's next:
+
+*   🤖 **Agentic Research workflows**: Autonomous agents that can scrape PubMed, summarize 50+ papers, and generate a meta-analysis report overnight.
+*   📱 **Mobile Companion App**: A React Native companion for monitoring long-running inference jobs and receiving research alerts on iOS/Android.
+*   ⚡ **Browser-Based Inference**: Integration of WebGPU to run localized models (like Llama-3-8b) directly in the browser for zero-latency analysis.
+*   🏥 **FHIR Integration**: Direct connectivity with Electronic Health Records (EHR) for secure clinical data context.
 
 ---
 © 2026 Med Square AI. Research Use Only.
